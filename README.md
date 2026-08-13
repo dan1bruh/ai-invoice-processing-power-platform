@@ -25,7 +25,7 @@ The goal of the projet was to automate an invoicing process worklfow while handl
 ## Workflow
 
   1. A PDF invoice is uploaded to a OneDrive folder
-  2. Power Automate automatically triggers the workflow<img width="1068" height="477" alt="arcihecture" src="https://github.com/user-attachments/assets/97c12de2-599d-4905-8f84-edbee1049b50" />
+  2. Power Automate automatically triggers the workflow
 
   3. AI Builder extractrs invoice information from the document
   4. Dataverse is queried to check whether the invoice number already exists
